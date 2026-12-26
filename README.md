@@ -1,93 +1,75 @@
-# Nebula AI — Multi-Agent AI Workspace
+# 🌌 Nebula AI
 
-A production-style, obsidian-glassmorphic **Multi-Agent AI Platform** built on a strictly free, no-card stack — combining real SSE token streaming, LangGraph orchestration, live web search, sandboxed coding previews, in-memory PDF/PPT generation, Flux image rendering, Docs Nexus RAG, an AI War Room debate arena, visual relay flows, interactive mind maps, conversation forking, and Razorpay Test Mode billing.
+**One workspace. Many AI agents.** Ask a question, and Nebula picks the right agent to chat, search, code, design or present.
+
+Built entirely on free, no-card services.
 
 ![React](https://img.shields.io/badge/React-18-10b981?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6-14b8a6?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-0d9488?style=flat-square&logo=tailwindcss&logoColor=white)
-![Express](https://img.shields.io/badge/Express-Node_ESM-0f172a?style=flat-square&logo=express&logoColor=white)
-![MongoDB Atlas](https://img.shields.io/badge/MongoDB-Atlas_M0-10b981?style=flat-square&logo=mongodb&logoColor=white)
-![Upstash Redis](https://img.shields.io/badge/Redis-Upstash_TLS-f43f5e?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Auth-Firebase-f59e0b?style=flat-square&logo=firebase&logoColor=white)
-![Render](https://img.shields.io/badge/Backend-Render_Free-06b6d4?style=flat-square&logo=render&logoColor=white)
-![Netlify](https://img.shields.io/badge/Frontend-Netlify-10b981?style=flat-square&logo=netlify&logoColor=white)
+![Express](https://img.shields.io/badge/Express-Node-0f172a?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-10b981?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-Upstash-f43f5e?style=flat-square&logo=redis&logoColor=white)
 
----
+## ✨ What can it do?
 
-## Key Capabilities
+| You want to... | Nebula gives you |
+|---|---|
+| 💬 Chat | Live streaming replies that remember your last 20 messages |
+| 🔎 Search the web | Answers with clickable sources (Tavily) |
+| 💻 Build a UI | Code with a live desktop, tablet and mobile preview |
+| 📄 Make a report | A designed PDF |
+| 📊 Present an idea | A PowerPoint deck with speaker notes |
+| 🎨 Create an image | Flux image generation |
+| 📚 Ask your documents | Upload PDF, TXT or MD and get cited answers |
 
-- **Zero-Latency Hybrid Router & LangGraph Orchestration**: Deterministic fast-path routing skips the Router LLM for greetings and unambiguous intents (`pdf`, `ppt`, `image`, `search`, `coding`, `docs`), falling back to `openai/gpt-oss-20b` only for ambiguous prompts.
-- **Real SSE Token Streaming**: `POST /api/agent/stream` streams live tokens for `Chat`, `Search`, and `Docs/RAG` with `requestAnimationFrame` delta batching, `AbortController` Stop control, and compression bypass so tokens never buffer.
-- **20-Message Upstash Redis Memory**: Per-conversation Redis history (TTL 24h) hydrated from MongoDB on cold cache, with `convs:<userId>` and `ragDocs:<userId>` micro-caches.
-- **Multi-Agent Creative & Engineering Studios**:
-  - **Live Web Radar** — Tavily web search with clickable source proof cards and image thumbnails.
-  - **Sandbox Forge** — Gemini (`gemini-3.5-flash-lite`) with automatic Groq fallback, populating a resizable multi-file `ArtifactPanel` with Desktop/Tablet/Mobile bezels, version rollback, and bundled HTML download.
-  - **PDF Foundry** — In-memory `pdfkit` A4 executive reports (4 themes, KPI row, callouts, page footers) streamed to Cloudinary `nebula-ai/pdfs`.
-  - **Slide Studio** — In-memory `pptxgenjs` 16:9 widescreen decks (4 themes, varied layouts, speaker notes) with interactive client carousel and inline base64 fallback.
-  - **Flux Vision** — Cloudflare Workers AI (`FormData` for `flux-2`, automatic JSON fallback to `flux-1-schnell`) with zoom/pan Lightbox and inline fallback.
-  - **Docs Nexus RAG** — `multer` memoryStorage upload (`.pdf`, `.txt`, `.md`), ESM-safe `pdf-parse`, chunking + optional background Gemini embeddings, Atlas `$vectorSearch` with keyword fallback, and cited passage proof cards.
-- **Live Studio & Neural Playground**:
-  - **AI War Room** — Sequential 3-persona SSE debate arena (`Founder`, `Code`, `Strategy`) + Judge consensus arc gauge.
-  - **Nebula Flows** — 3 one-click sequential relay pipelines with animated SVG bezier execution graph, optional step toggles, and handoffs to PPT / Sandbox / Mind Map / Flashcards.
-  - **Neural Mind Map** — Pure SVG interactive pan/zoom/draggable concept graph with `Ask Nebula →` node popovers and Canvas2D PNG export.
-  - **Conversation Multiverse** — Fork any message into a parallel timeline branch and switch via the header Branch Switcher.
-  - **Voice Cockpit & Focus Audio** — Live Canvas2D `AnalyserNode` mic waveform (`EN-US` / `EN-IN` / `TA-IN`), `speechSynthesis` Read Aloud, and zero-asset Web Audio ambient soundscape (*Rain* / *Obsidian Drone*).
-  - **3D Flip Flashcards & Branded Share Cards** — Pure CSS 3D study cards and `1200×675` Canvas2D PNG snapshots.
-- **Razorpay Test Mode Billing & Gamification**: Server-side INR order pricing, `crypto.timingSafeEqual` HMAC-SHA256 verification, replay protection, receipt history, XP/Level HUD, achievements, confetti bursts, `Ctrl+K` Command Palette, `?` Shortcuts, Settings drawer, Obsidian/Daylight themes, and ErrorBoundary.
+## 🚀 Fun stuff to try
 
----
+- ⚔️ **AI War Room:** three AI personas debate, and a judge gives the verdict.
+- 🧠 **Mind Map:** turn ideas into a draggable concept graph.
+- 🔀 **Multiverse:** branch any message into a new timeline.
+- 🔗 **Nebula Flows:** chain agents together in one click.
+- 🎙️ **Voice mode:** speak in English or Tamil, and hear replies read aloud.
+- 🃏 **Flashcards:** flip through 3D study cards.
+- 🏆 **XP and achievements:** level up as you use it.
 
-## Architecture
+Also included: Razorpay **test mode** billing, `Ctrl+K` command palette, and dark/light themes.
+
+## 🛠️ How it works
 
 ```mermaid
 flowchart LR
-  User["Browser (React + Vite + Redux)"] -->|HTTPS + Cookie| Netlify["Netlify CDN (client/dist)"]
-  User -->|REST + SSE Streaming| API["Render Free API (Express ESM)"]
-  API --> Redis["Upstash Redis (Sessions, Memory, Cache)"]
-  API --> Mongo["MongoDB Atlas M0 (Users, Chats, Chunks, Payments)"]
-  API --> Auth["Firebase Admin SDK (verifyIdToken)"]
-  API --> AI["Groq / Gemini / Tavily / Cloudflare Flux"]
-  API --> Cloud["Cloudinary (nebula-ai/)"]
+  You --> React[React app on Netlify]
+  React --> API[Express + LangGraph on Render]
+  API --> AI[Groq, Gemini, Tavily, Cloudflare]
+  API --> Data[MongoDB, Redis, Cloudinary]
+  API --> Auth[Firebase Auth]
 ```
 
----
+## ⚡ Run it locally
 
-## Local Setup
+```bash
+# 1. Install
+cd server && npm install
+cd ../client && npm install
+```
 
-1. **Clone & install**
-   ```bash
-   cd server && npm install
-   cd ../client && npm install
-   ```
-2. **Configure environment files** (never commit real `.env` or `serviceAccountKey.json`!)
-   - Copy `server/.env.example` → `server/.env` and fill in your free-tier keys.
-   - Copy `client/.env.example` → `client/.env` and fill in public `VITE_*` Firebase / server URL / Razorpay Test Key ID values.
-   - Place `server/serviceAccountKey.json` locally (or provide single-line `FIREBASE_SERVICE_ACCOUNT_JSON`).
-3. **Run development servers**
-   ```bash
-   # Terminal 1
-   cd server && npm run dev
+2. Copy `.env.example` to `.env` in both `server` and `client`, then add your keys.
+3. Add your Firebase `serviceAccountKey.json` inside `server` (or set `FIREBASE_SERVICE_ACCOUNT_JSON`).
 
-   # Terminal 2
-   cd client && npm run dev
-   ```
-4. **Verify health**: open `http://localhost:8000/api/health` (returns strictly boolean integration flags).
+```bash
+# 4. Start (two terminals)
+cd server && npm run dev
+cd client && npm run dev
+```
 
----
+Check the backend at `http://localhost:8000/api/health`.
 
-## Deployment Blueprint
+## 🌍 Deploy
 
-- **Backend (Render)**: Deploy directly via [`render.yaml`](render.yaml) (`Root Directory: server`, `Start Command: npm start`, `Health Check: /api/health`). Populate all `sync: false` env vars in Render Dashboard (`NODE_ENV=production`, `FRONTEND_URL=https://your-site.netlify.app`).
-- **Frontend (Netlify)**: Deploy directly via [`netlify.toml`](netlify.toml) (`Base: client`, `Build: npm run build`, `Publish: dist`). Set public `VITE_*` variables in Netlify and add your Netlify domain to **Firebase Authorized Domains**.
+- **Backend (Render):** uses `render.yaml`. Set `NODE_ENV=production`, `FRONTEND_URL` and your other keys.
+- **Frontend (Netlify):** uses `netlify.toml`. Set the `VITE_*` variables, then add your Netlify domain to Firebase **Authorized Domains**.
 
----
+## 🔒 Security
 
-## Security & Free-Tier Performance Notes
+Server secrets stay on the server, `.env` files are git-ignored, requests are rate-limited, and session cookies are HTTP-only.
 
-- **Secret Hygiene**: Zero server secrets exist in `client/src/`. `.env`, `client/.env`, `server/.env`, and `server/serviceAccountKey.json` are excluded in `.gitignore`.
-- **Hardening**: `x-powered-by` disabled, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, rate limiting, HTTP-only `sameSite`/`secure` session cookies, and graceful `SIGTERM`/`SIGINT` shutdown.
-- **Speed & Free-Tier Resilience**: Route-level `React.lazy()` code splitting, `PrismLight` syntax chunking, non-SSE gzip compression, singleton LLM/DB/Redis pools, `Server-Timing` headers, Render cold-start wake-up banner, and `maxRetries: 0` explicit timeouts to stay comfortably inside Groq RPM/TPM limits.
-
----
-
-Built as a full-stack AI engineering showcase using 100% free-tier infrastructure.
+⚠️ Never commit `.env` or `serviceAccountKey.json`.
