@@ -1,0 +1,17 @@
+{
+  "name": "Nebula AI — Multi-Agent Workspace",
+  "short_name": "Nebula AI",
+  "description": "Production-style multi-agent AI workspace for live research, coding sandboxes, PDF/PPT creation, Flux images, Docs Nexus RAG, AI War Room debates, and visual flows.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070818",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
